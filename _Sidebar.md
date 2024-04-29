@@ -3,6 +3,6 @@
 If you want a high level overview of the design of this engine and the rationale behind it, check out these links:
 
 - [Overall Rationale](https://github.com/alexispurslane/embryo-engine/wiki/Rationale)
-- [Data-Driven Design](https://github.com/alexispurslane/embryo-engine/wiki/DataDrivenDesign)
-- [Simulation-Heavy and Object-Flexible](https://github.com/alexispurslane/embryo-engine/wiki/SimulationHeavyObjectFlexible)
-- [Unique Architectural Choices](https://github.com/alexispurslane/embryo-engine/wiki/UniqueArchitecturalChoices)
+- [Data-Driven Design](https://github.com/alexispurslane/embryo-engine/wiki/Data%E2%80%90Driven-Design)
+- [Simulation-Heavy and Object-Flexible](https://github.com/alexispurslane/embryo-engine/wiki/Simulation%E2%80%90Heavy-and-Object%E2%80%90Flexible)
+- [Unique Architectural Choices](https://github.com/alexispurslane/embryo-engine/wiki/Unique-Architectural-Choices)
