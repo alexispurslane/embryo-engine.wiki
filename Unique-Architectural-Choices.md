@@ -62,3 +62,20 @@ At the same time, I used an approach similar to Naughty Dog's, where almost all 
 
 > [!CAUTION]
 > TLDR: this column-based approach is something that most ECSs don't try, usually because the performance benefits of branchless, cache-local execution of systems outweigh the parallelism benefits of this, but in my case, since most systems will probably be scripted and running in a WASIX runtime anyway, and might be JIT'd too, my cache-locality and branchlessness are shot to hell anyway, so I have to make up for it somehow!
+
+---
+
+## Footnotes
+
+[^6]: https://en.m.wikipedia.org/wiki/Data-oriented_design
+
+[^7]: For a basic intro about what these are, see the excellent *ECS back and     forth* series, part 2: https://skypjack.github.io/2019-03-07-ecs-baf-part-2/
+
+[^8]:     <https://www.gamedeveloper.com/programming/multithreaded-game-engine-architectures>.     See also: <https://vkguide.dev/docs/extra-chapter/multithreading/>
+
+[^9]: https://www.youtube.com/watch?v=-x0orqFrHGA
+
+[^10]: https://www.youtube.com/watch?v=v2Q_zHG3vqg
+
+[^11]: https://www.gdcvault.com/play/1021926/Destiny-s-Multithreaded-Rendering
+
